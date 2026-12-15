@@ -1,0 +1,11 @@
+# Keep the exact byte representation used by the integrity manifest.
+*.xlsx binary
+*.csv -text
+*.jsonl -text
+*.ris -text
+*.html text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
