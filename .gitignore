@@ -1,0 +1,26 @@
+# Keep research runs and captured responses out of Git.
+runs/
+results/
+independent/
+consensus/
+private*.json
+blind*.json
+scores*.csv
+summary.csv
+paired.csv
+case_scores.csv
+agreement.csv
+adjudicate.csv
+
+# Local tooling and credentials
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+~$*
+.DS_Store
+.ipynb_checkpoints/
